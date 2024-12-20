@@ -1,0 +1,1 @@
+To deploy the Market-simulator repository from Jaci-Arch, clone the repository, install dependencies with `pip`, and run the simulation script. Ensure Python 3.8+ and a stable internet connection.
