@@ -1,0 +1,1 @@
+The Jaci-Arch/Market-simulator project is structured around a modular design, with separate components for data handling, simulation logic, and visualization. This architecture ensures scalability and ease of maintenance, allowing for efficient development and integration of new features.
