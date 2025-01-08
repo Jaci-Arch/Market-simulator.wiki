@@ -1,0 +1,1 @@
+Jaci-Arch/Market-simulator is an open-source project that simulates financial markets. It allows users to create, test, and analyze trading strategies in a realistic environment. The project focuses on providing a flexible and extensible framework for market simulation research and development.
